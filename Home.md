@@ -5,3 +5,7 @@
 # 存储方式
 
 - [Backblaze S3](https://github.com/sduoduo233/imgu2/wiki/Backblaze-S3)
+
+# OAUTH 登录
+
+- [Google 登录](https://github.com/sduoduo233/imgu2/wiki/Google-%E7%99%BB%E5%BD%95)
