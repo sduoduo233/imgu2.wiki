@@ -24,3 +24,4 @@
 
 ![](https://github.com/sduoduo233/imgu2/assets/85996970/71a93b09-6f0d-4264-b480-35aad22776d2)
 
+6. 重启服务器
