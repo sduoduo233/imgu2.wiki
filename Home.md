@@ -1,1 +1,5 @@
-Welcome to the imgu2 wiki!
+# 快速开始
+
+- [安装](https://github.com/sduoduo233/imgu2/wiki/%E5%AE%89%E8%A3%85)
+
+# 存储方式
