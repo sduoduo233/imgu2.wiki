@@ -12,3 +12,5 @@
 - [Github 登录](https://github.com/sduoduo233/imgu2/wiki/Github-%E7%99%BB%E5%BD%95)
 
 # 设置
+
+- [用户组](https://github.com/sduoduo233/imgu2/wiki/%E7%94%A8%E6%88%B7%E7%BB%84)
