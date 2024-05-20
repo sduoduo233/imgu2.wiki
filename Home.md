@@ -10,3 +10,5 @@
 
 - [Google 登录](https://github.com/sduoduo233/imgu2/wiki/Google-%E7%99%BB%E5%BD%95)
 - [Github 登录](https://github.com/sduoduo233/imgu2/wiki/Github-%E7%99%BB%E5%BD%95)
+
+# 设置
